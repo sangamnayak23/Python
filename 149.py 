@@ -1,0 +1,26 @@
+# Grocery List Manager using python programming language 
+groceries = []
+
+while True:
+    print("\n1. Add Item")
+    print("2. View List")
+    print("3. Exit")
+
+    choice = input("Enter your choice: ")
+
+    if choice == "1":
+        item = input("Enter grocery item: ")
+        groceries.append(item)
+        print("Item added successfully!")
+
+    elif choice == "2":
+        print("\nYour Grocery List:")
+        for item in groceries:
+            print("-", item)
+
+    elif choice == "3":
+        print("Thank you for using the Grocery List Manager!")
+        break
+
+    else:
+        print("Invalid choice. Try again.")
