@@ -1,0 +1,21 @@
+# Number Memory Game using python programming language 
+
+import random
+import time
+
+number = random.randint(100, 999)
+
+print("Remember this number:")
+print(number)
+
+time.sleep(3)
+
+print("\n" * 30)
+
+guess = input("Enter the number you remember: ")
+
+if guess == str(number):
+    print("Correct! Great memory!")
+else:
+    print("Wrong answer!")
+    print("The correct number was:", number)
