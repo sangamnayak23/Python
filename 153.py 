@@ -1,0 +1,20 @@
+# Word Scramble Game using python programming language 
+
+import random
+
+words = ["python", "apple", "school", "computer"]
+
+word = random.choice(words)
+scrambled = list(word)
+random.shuffle(scrambled)
+
+print("Guess the original word!")
+print("Scrambled word:", "".join(scrambled))
+
+guess = input("Enter your guess: ").lower()
+
+if guess == word:
+    print("Correct! Well done!")
+else:
+    print("Wrong guess!")
+    print("Correct word:", word)
