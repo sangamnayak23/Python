@@ -1,0 +1,22 @@
+# Birthday Reminder using python programming language 
+
+birthdays = {}
+
+count = int(input("How many birthdays do you want to add? "))
+
+for i in range(count):
+    name = input("Enter person's name: ")
+    date = input("Enter birthday (DD-MM): ")
+    birthdays[name] = date
+
+print("\nBirthday List:")
+
+for name, date in birthdays.items():
+    print(name, ":", date)
+
+search = input("\nEnter a name to find birthday: ")
+
+if search in birthdays:
+    print("Birthday:", birthdays[search])
+else:
+    print("Birthday not found!")
