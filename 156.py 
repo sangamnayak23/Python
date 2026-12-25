@@ -1,0 +1,20 @@
+# Expense Summary Generator using python programming language 
+
+expenses = []
+
+count = int(input("How many expenses do you want to add? "))
+
+for i in range(count):
+    name = input("Enter expense name: ")
+    amount = float(input("Enter expense amount: "))
+
+    expenses.append({"name": name, "amount": amount})
+
+total = sum(item["amount"] for item in expenses)
+
+print("\nExpense Summary:")
+
+for item in expenses:
+    print(item["name"], ":", item["amount"])
+
+print("Total Expenses: ₹", total)
