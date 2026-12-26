@@ -1,0 +1,16 @@
+# To-Do List with File Storage using python programming language 
+
+filename = "tasks.txt"
+
+task = input("Enter a task: ")
+
+# Save the task to a file
+with open(filename, "a") as file:
+    file.write(task + "\n")
+
+print("\nYour Saved Tasks:")
+
+# Read and display all saved tasks
+with open(filename, "r") as file:
+    for line in file:
+        print("-", line.strip())
