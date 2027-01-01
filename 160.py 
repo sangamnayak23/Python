@@ -1,0 +1,39 @@
+
+# Password-Protected Notes App using python programming language 
+
+password = "python123"
+notes = []
+
+entered_password = input("Enter password to open notes: ")
+
+if entered_password == password:
+    while True:
+        print("\n--- Notes App ---")
+        print("1. Add Note")
+        print("2. View Notes")
+        print("3. Exit")
+
+        choice = input("Enter your choice: ")
+
+        if choice == "1":
+            note = input("Enter your note: ")
+            notes.append(note)
+            print("Note saved successfully!")
+
+        elif choice == "2":
+            if len(notes) == 0:
+                print("No notes available.")
+            else:
+                print("\nYour Notes:")
+                for i, note in enumerate(notes, start=1):
+                    print(f"{i}. {note}")
+
+        elif choice == "3":
+            print("Exiting Notes App...")
+            break
+
+        else:
+            print("Invalid choice!")
+
+else:
+    print("Incorrect password! Access denied.")
